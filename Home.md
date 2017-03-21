@@ -1,1 +1,1 @@
-Welcome to the fastdex wiki!
+[原理分析](http://www.jianshu.com/p/53923d8f241c)
